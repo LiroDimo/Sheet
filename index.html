@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="data/favicon.svg" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Blue Archive</title>
+</head>
+<body>
+    <header class="header">
+        <hgroup class="brand">
+            <h1>BLUE ARCHIVE</h1>
+            <h2>Ficha de Personagem · <span data-text="name"></span></h2>
+        </hgroup>
+        <button type="button" id="clean-button" title="Limpar ficha!">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="9.5" y1="12.5" x2="14.5" y2="17.5"></line>
+                <line x1="14.5" y1="12.5" x2="9.5" y2="17.5"></line>
+            </svg>
+        </button>
+    </header>
+    <main class="main-wrapper">
+        <aside class="main-side">
+            <section class="panel profile">
+                <figure>
+                    <img src="" alt=" " data-value="image" id="character-pic" title="Trocar imagem">
+                    <figcaption>
+                        <h3 data-text="name"></h3>
+                        <div class="figure-subtitle">
+                            <span data-text="school"></span> · 
+                            <span data-text="clase"></span> · 
+                            <span data-text="lineage"></span> 
+                        </div>
+                    </figcaption>
+                </figure>
+                <div class="panel-body">
+                    <div class="profile-content">
+                        <label for="profile-name">NOME</label>
+                        <input type="text" id="profile-name" placeholder="Misono Mika" data-text="name" name="name">
+                    </div>
+                    <div class="profile-row">
+                        <div class="profile-content level">
+                            <label for="">NÍVEL</label>
+                            <input type="number" id="profile-level" data-number="level" name="level" min="1" max="20">
+                        </div>
+                        <div class="profile-content">
+                            <label for="">JOGADOR</label>
+                            <input type="text" id="profile-player" placeholder="Miguel" data-text="player" name="player">
+                        </div>
+                    </div>
+                    <div class="profile-row stars" id="stars-row">
+                        <div class="stars-row empty">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                        </div>
+                        <div class="stars-row full">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                </polygon>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="panel status">
+                <header class="panel-header">
+                    <h2>STATUS</h2>
+                </header>
+                <div class="panel-body">
+                    <div class="status-wrapper">
+                        <div class="defense-container">
+                            <label for="defense">DEFESA</label>
+                            <output id="defense" data-number="defense"></output>
+                        </div>
+                        <div class="status-hud">
+                            <div class="status-row hp" data-attribute="HP">
+                                <label for="">HP</label>
+                                <div class="status-bar"></div>
+                                <input type="number" id="current-hp" data-number="currentHP" name="currentHP" title="HP atual">
+                                <input type="number" id="max-hp" data-number="maxHP" name="maxHP" min="0" max="0" title="HP máximo">
+                            </div>
+                            <div class="status-row lp" data-attribute="LP">
+                                <label for="">LP</label>
+                                <div class="status-bar"></div>
+                                <input type="number" id="current-lp" data-number="currentLP" name="currentLP" title="LP atual">
+                                <input type="number" id="max-lp" data-number="maxLP" name="maxLP" min="0" max="3" title="LP máximo">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="status-row status-bonus">
+                        <div class="status-container">
+                            <label for="bonus-defense">Defesa Bônus</label>
+                            <input type="number" id="bonus-defense" data-number="bonusDefense" name="bonusDefense">
+                        </div>
+                        <div class="status-container">
+                            <label for="temp-life">Vida Temporária</label>
+                            <input type="number" id="temp-life" data-number="tempLife" name="tempLife">
+                        </div>
+                        <div class="status-container">
+                            <label for="rd">Redução de Dano</label>
+                            <input type="number" id="rd" data-number="damageReduction" name="damageReduction">
+                        </div>
+                    </div>
+                    <div class="status-row init-speed">
+                        <input type="text" id="speed" data-text="speed" name="speed" value="9m" placeholder="9 Metros">
+                        <input type="number" id="init" data-number="init" name="init" value="0">
+                    </div>
+                </div>
+            </section>
+            <section class="panel notes">
+                <header class="panel-header">
+                    <h2>DIÁRIO</h2>
+                </header>
+                <div class="panel-body">
+                    <textarea id="notes" data-text="notes" name="notes" autocomplete="off" spellcheck="false"></textarea>
+                </div>
+            </section>
+        </aside>
+        <div class="main">
+            <section class="panel identity">
+                <header class="panel-header">
+                    <h2>IDENTIDADE</h2>
+                </header>
+                <div class="panel-body">
+                    <div class="identity-row">
+                        <div class="identity-container">
+                            <label for="school-select">ESCOLA</label>
+                            <select id="school-select" data-text="school" name="school">
+                                <option value="Abydos High School">Abydos High School</option>
+                                <option value="Arius Branch School">Arius Branch School</option>
+                                <option value="Gehenna Academy">Gehenna Academy</option>
+                                <option value="Highlander Railroad Academy">Highlander Railroad Academy</option>
+                                <option value="Hyakkiyako Alliance Academy">Hyakkiyako Alliance Academy</option>
+                                <option value="Millennium Science School">Millennium Science School</option>
+                                <option value="Red Winter Federal Academy">Red Winter Federal Academy</option>
+                                <option value="Shanhaijing Senior High School">Shanhaijing Senior High School</option>
+                                <option value="SRT Special Academy">SRT Special Academy</option>
+                                <option value="Trinity General School">Trinity General School</option>
+                                <option value="Valkyrie Police Academy">Valkyrie Police Academy</option>
+                                <option value="General Student Council">General Student Council</option>
+                            </select>
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </div>
+                        <div class="identity-container">
+                            <label for="club-select">CLUBE</label>
+                            <select id="club-select" data-text="club" name="club">
+                                <option value="Clube de Engenharia">Clube de Engenharia</option>
+                                <option value="Clube de Hacking">Clube de Hacking</option>
+                                <option value="Clube de Jornalismo">Clube de Jornalismo</option>
+                                <option value="Clube de Karatê">Clube de Karatê</option>
+                                <option value="Clube de Kendo">Clube de Kendo</option>
+                                <option value="Clube de Robótica">Clube de Robótica</option>
+                                <option value="Clube de Sobrevivência">Clube de Sobrevivência</option>
+                                <option value="Clube de Teatro">Clube de Teatro</option>
+                                <option value="Clube de Tiro Esportivo">Clube de Tiro Esportivo</option>
+                                <option value="Comitê de Justiça">Comitê de Justiça</option>
+                                <option value="Esquadrão de Primeiros Socorros">Esquadrão de Primeiros Socorros</option>
+                                <option value="Conselho Estudantil">Conselho Estudantil</option>
+                                <option value="Sem Clube">Sem Clube</option>
+                            </select>
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </div>
+                        <div class="identity-container">
+                            <label for="clase-select">CLASSE</label>
+                            <select id="clase-select" data-text="clase" name="clase">
+                                <option value="Assalto">Assalto</option>
+                                <option value="Engenheiro">Engenheiro</option>
+                                <option value="Médico">Médico</option>
+                                <option value="Sniper">Sniper</option>
+                                <option value="Tático">Tático</option>
+                                <option value="Vanguarda">Vanguarda</option>
+                            </select>
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </div>
+                        <div class="identity-container">
+                            <label for="lineage-select">LINHAGEM</label>
+                            <select id="lineage-select" data-text="lineage" name="lineage">
+                                <option value="Humano">Humano</option>
+                                <option value="Androide">Androide</option>
+                                <option value="Anjo">Anjo</option>
+                                <option value="Besta">Besta</option>
+                                <option value="Demônio">Demônio</option>
+                                <option value="Elfo">Elfo</option>
+                            </select>
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="identity-content">
+                        <div class="identity-wrapper">
+                            <span data-text="school"></span>
+                            <p data-text="school"></p>
+                        </div>
+                        <div class="identity-wrapper">
+                            <span data-text="clase"></span>
+                            <p data-text="clase"></p>
+                        </div>
+                        <div class="identity-wrapper">
+                            <span data-text="lineage"></span>
+                            <p data-text="lineage"></p>
+                        </div>
+                        <div class="identity-wrapper">
+                            <span data-text="club"></span>
+                            <p data-text="club"></p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="panel attributes">
+                <header class="panel-header">
+                    <h2>ATRIBUTOS</h2>
+                </header>
+                <div class="panel-body">
+                    <div class="attribute-card panel">
+                        <h3>FOR</h3>
+                        <input type="number" data-number="str" name="str">
+                        <output>0</output>
+                        <h4>Força</h4>
+                        <menu>
+                            <li><button type="button">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                </svg>
+                            </button></li>
+                            <li><button type="button">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                </svg>
+                            </button></li>
+                        </menu>
+                    </div>
+                    <div class="attribute-card panel">
+                        <h3>DES</h3>
+                        <input type="number" data-number="dex" name="dex">
+                        <output>0</output>
+                        <h4>Destreza</h4>
+                        <menu>
+                            <li><button type="button">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                </svg>
+                            </button></li>
+                            <li><button type="button">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                </svg>
+                            </button></li>
+                        </menu>
+                    </div>
+                    <div class="attribute-card panel">
+                        <h3>CON</h3>
+                        <input type="number" data-number="con" name="con">
+                        <output>0</output>
+                        <h4>Constituição</h4>
+                        <menu>
+                            <li><button type="button">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                </svg>
+                            </button></li>
+                            <li><button type="button">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                </svg>
+                            </button></li>
+                        </menu>
+                    </div>
+                    <div class="attribute-card panel">
+                        <h3>INT</h3>
+                        <input type="number" data-number="int" name="int">
+                        <output>0</output>
+                        <h4>Inteligência</h4>
+                        <menu>
+                            <li><button type="button">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                </svg>
+                            </button></li>
+                            <li><button type="button">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                </svg>
+                            </button></li>
+                        </menu>
+                    </div>
+                    <div class="attribute-card panel">
+                        <h3>SAB</h3>
+                        <input type="number" data-number="wis" name="wis">
+                        <output>0</output>
+                        <h4>Sabedoria</h4>
+                        <menu>
+                            <li><button type="button">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                </svg>
+                            </button></li>
+                            <li><button type="button">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                </svg>
+                            </button></li>
+                        </menu>
+                    </div>
+                    <div class="attribute-card panel">
+                        <h3>CAR</h3>
+                        <input type="number" data-number="cha" name="cha">
+                        <output>0</output>
+                        <h4>Carisma</h4>
+                        <menu>
+                            <li><button type="button">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                </svg>
+                            </button></li>
+                            <li><button type="button">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                </svg>
+                            </button></li>
+                        </menu>
+                    </div>
+                </div>
+            </section>
+            <section class="panel expertise">
+                <header class="panel-header">
+                    <h2>PERÍCIAS</h2>
+                </header>
+                <div class="panel-body">
+                    <div class="expertise-title">
+                        <label for="natural">Perícias Naturais</label>
+                    </div>
+                    <div class="expertise-container" id="natural">
+                        <div class="expertise-wrapper">
+                            <div class="expertise-row" data-attribute="dex">
+                                <div class="diamond"></div>
+                                <h3>Acrobacia</h3>
+                                <span>Des</span>
+                                <output>0</output>
+                                <select id="acrobatics-domain" data-number="acrobaticsDomain" name="acrobaticsDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="acrobaticsBonus" name="acrobaticsBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="str">
+                                <div class="diamond"></div>
+                                <h3>Atletismo</h3>
+                                <span>For</span>
+                                <output>0</output>
+                                <select id="athletics-domain" data-number="athleticsDomain" name="athleticsDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="athleticsBonus" name="athleticsBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="cha">
+                                <div class="diamond"></div>
+                                <h3>Atuação</h3>
+                                <span>Car</span>
+                                <output>0</output>
+                                <select id="performance-domain" data-number="performanceDomain" name="performanceDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="performanceBonus" name="performanceBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="cha">
+                                <div class="diamond"></div>
+                                <h3>Enganação</h3>
+                                <span>Car</span>
+                                <output>0</output>
+                                <select id="deception-domain" data-number="deceptionDomain" name="deceptionDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="deceptionBonus" name="deceptionBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="con">
+                                <div class="diamond"></div>
+                                <h3>Fortitude</h3>
+                                <span>Con</span>
+                                <output>0</output>
+                                <select id="fortitude-domain" data-number="fortitudeDomain" name="fortitudeDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="fortitudeBonus" name="fortitudeBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="dex">
+                                <div class="diamond"></div>
+                                <h3>Furtividade</h3>
+                                <span>Des</span>
+                                <output>0</output>
+                                <select id="stealth-domain" data-number="stealthDomain" name="stealthDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="stealthBonus" name="stealthBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="int">
+                                <div class="diamond"></div>
+                                <h3>História</h3>
+                                <span>Int</span>
+                                <output>0</output>
+                                <select id="history-domain" data-number="historyDomain" name="historyDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="historyBonus" name="historyBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="cha">
+                                <div class="diamond"></div>
+                                <h3>Intimidação</h3>
+                                <span>Car</span>
+                                <output>0</output>
+                                <select id="intimidation-domain" data-number="intimidationDomain" name="intimidationDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="intimidationBonus" name="intimidationBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="expertise-wrapper">
+                            <div class="expertise-row" data-attribute="wis">
+                                <div class="diamond"></div>
+                                <h3>Intuição</h3>
+                                <span>Sab</span>
+                                <output>0</output>
+                                <select id="insight-domain" data-number="insightDomain" name="insightDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="insightBonus" name="insightBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="int">
+                                <div class="diamond"></div>
+                                <h3>Investigação</h3>
+                                <span>Int</span>
+                                <output>0</output>
+                                <select id="investigation-domain" data-number="investigationDomain" name="investigationDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="investigationBonus" name="investigationBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="wis">
+                                <div class="diamond"></div>
+                                <h3>Mente</h3>
+                                <span>Sab</span>
+                                <output>0</output>
+                                <select id="mind-domain" data-number="mindDomain" name="mindDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="mindBonus" name="mindBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="wis">
+                                <div class="diamond"></div>
+                                <h3>Percepção</h3>
+                                <span>Sab</span>
+                                <output>0</output>
+                                <select id="perception-domain" data-number="perceptionDomain" name="perceptionDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="perceptionBonus" name="perceptionBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="cha">
+                                <div class="diamond"></div>
+                                <h3>Persuasão</h3>
+                                <span>Car</span>
+                                <output>0</output>
+                                <select id="persuasion-domain" data-number="persuasionDomain" name="persuasionDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="persuasionBonus" name="persuasionBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="dex">
+                                <div class="diamond"></div>
+                                <h3>Prestidigitação</h3>
+                                <span>Des</span>
+                                <output>0</output>
+                                <select id="sleight-of-hand-domain" data-number="sleightOfHandDomain" name="sleightOfHandDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="sleightOfHandBonus" name="sleightOfHandBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="dex">
+                                <div class="diamond"></div>
+                                <h3>Reflexos</h3>
+                                <span>Des</span>
+                                <output>0</output>
+                                <select id="reflexes-domain" data-number="reflexesDomain" name="reflexesDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="reflexesBonus" name="reflexesBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="wis">
+                                <div class="diamond"></div>
+                                <h3>Sobrevivência</h3>
+                                <span>Sab</span>
+                                <output>0</output>
+                                <select id="survival-domain" data-number="survivalDomain" name="survivalDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="survivalBonus" name="survivalBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>  
+                        </div>
+                    </div>
+                    <div class="expertise-title">
+                        <label for="trainer">Perícias Treinadas</label>
+                        <label for="combat">Perícias de Combate</label>
+                    </div>
+                    <div class="expertise-container">
+                        <div class="expertise-wrapper" id="trainer">
+                            <div class="expertise-row" data-attribute="int">
+                                <div class="diamond"></div>
+                                <h3>Artilharia</h3>
+                                <span>Int</span>
+                                <output>0</output>
+                                <select id="artillery-domain" data-number="artilleryDomain" name="artilleryDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="artilleryBonus" name="artilleryBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="int">
+                                <div class="diamond"></div>
+                                <h3>Fabricação</h3>
+                                <span>Int</span>
+                                <output>0</output>
+                                <select id="crafting-domain" data-number="craftingDomain" name="craftingDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="craftingBonus" name="craftingBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="wis">
+                                <div class="diamond"></div>
+                                <h3>Medicina</h3>
+                                <span>Sab</span>
+                                <output>0</output>
+                                <select id="medicine-domain" data-number="medicineDomain" name="medicineDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="medicineBonus" name="medicineBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="dex">
+                                <div class="diamond"></div>
+                                <h3>Pilotagem</h3>
+                                <span>Des</span>
+                                <output>0</output>
+                                <select id="piloting-domain" data-number="pilotingDomain" name="pilotingDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="pilotingBonus" name="pilotingBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="cha">
+                                <div class="diamond"></div>
+                                <h3>Política</h3>
+                                <span>Car</span>
+                                <output>0</output>
+                                <select id="politics-domain" data-number="politicsDomain" name="politicsDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="politicsBonus" name="politicsBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="int">
+                                <div class="diamond"></div>
+                                <h3>Tecnologia</h3>
+                                <span>Int</span>
+                                <output>0</output>
+                                <select id="technology-domain" data-number="technologyDomain" name="technologyDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="technologyBonus" name="technologyBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="expertise-wrapper" id="combat">
+                            <div class="expertise-row" data-attribute="cbt">
+                                <div class="diamond"></div>
+                                <h3>Corpo a Corpo</h3>
+                                <span></span>
+                                <output>0</output>
+                                <select id="melee-domain" data-number="meleeDomain" name="meleeDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="meleeBonus" name="meleeBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="cbt">
+                                <div class="diamond"></div>
+                                <h3>Armas Leves</h3>
+                                <span></span>
+                                <output>0</output>
+                                <select id="light-weapons-domain" data-number="lightWeaponsDomain" name="lightWeaponsDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="lightWeaponsBonus" name="lightWeaponsBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="cbt">
+                                <div class="diamond"></div>
+                                <h3>Espingardas</h3>
+                                <span></span>
+                                <output>0</output>
+                                <select id="shotguns-domain" data-number="shotgunsDomain" name="shotgunsDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="shotgunsBonus" name="shotgunsBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="cbt">
+                                <div class="diamond"></div>
+                                <h3>Fuzil de Assalto</h3>
+                                <span></span>
+                                <output>0</output>
+                                <select id="assault-rifle-domain" data-number="assaultRifleDomain" name="assaultRifleDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="assaultRifleBonus" name="assaultRifleBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="cbt">
+                                <div class="diamond"></div>
+                                <h3>Fuzil de Precisão</h3>
+                                <span></span>
+                                <output>0</output>
+                                <select id="sniper-rifle-domain" data-number="sniperRifleDomain" name="sniperRifleDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="sniperRifleBonus" name="sniperRifleBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                            <div class="expertise-row" data-attribute="cbt">
+                                <div class="diamond"></div>
+                                <h3>Esquiva</h3>
+                                <span></span>
+                                <output>0</output>
+                                <select id="dodge-domain" data-number="dodgeDomain" name="dodgeDomain">
+                                    <option value="0">Comum</option>
+                                    <option value="1">Iniciante</option>
+                                    <option value="2">Experiente</option>
+                                    <option value="3">Especialista</option>
+                                </select>
+                                <input type="number" data-number="dodgeBonus" name="dodgeBonus">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="panel inventory">
+                <header class="panel-header">
+                    <h2>INVENTÁRIO</h2>
+                    <button class="header-button" type="button" popovertarget="item-pop">
+                        Adicionar Item
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                        </svg>                            
+                    </button>
+                </header>
+                <div class="panel-body cards-row" name="items"></div>
+            </section> 
+            <section class="panel skills">
+                <header class="panel-header">
+                    <h2>HABILIDADES</h2>
+                    <button class="header-button open" type="button" data-pop="skills">
+                        Adicionar Habilidade
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                        </svg>                            
+                    </button>
+                </header>
+                <div class="panel-body cards-row"  name="skills"></div>
+            </section>
+        </div>
+        <div class="dialog item-pop panel" id="item-pop" popover="auto">
+        <header>NOVO ITEM</header>
+        <div>
+            <menu>
+                <li><button type="button" class="open" data-pop="arms">Arma</button></li>
+                <li><button type="button" class="open" data-pop="armors">Colete</button></li>
+                <li><button type="button" class="open" data-pop="items">Item</button></li>
+            </menu>
+        </div>
+    </div>
+        <dialog class="dialog panel" data-pop="arms">
+            <form method="dialog">
+                <header>NOVA ARMA</header>
+                <div class="dialog-body">
+                    <div class="dialog-row">
+                        <div class="dialog-wrapper">
+                            <label for="">Nome</label>
+                            <input type="text" name="name" placeholder="Fuzil de Serviço">
+                        </div>
+                        <div class="dialog-wrapper">
+                            <label for="">Categoria</label>
+                            <select name="cat">
+                                <option value="pistol">Pistola</option>
+                                <option value="smg">SMG</option>
+                                <option value="rifle">Fuzil</option>
+                                <option value="sniper">Sniper</option>
+                                <option value="shotgun">Espingarda</option>
+                                <option value="sharp">Cortante</option>
+                                <option value="blunt">Contudente</option>
+                            </select>
+                        </div>
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="dialog-row">
+                        <div class="dialog-wrapper">
+                            <label for="">Dano</label>
+                            <input type="text" name="damage" placeholder="1d8">
+                        </div>
+                        <div class="dialog-wrapper">
+                            <label for="">Crítico</label>
+                            <input type="text" name="critical" placeholder="2x">
+                        </div>
+                    </div>
+                    <div class="dialog-row">
+                        <div class="dialog-wrapper">
+                            <label for="">Tipo</label>
+                            <input type="text" name="type" placeholder="Balístico">
+                        </div>
+                        <div class="dialog-wrapper">
+                            <label for="">Alcance</label>
+                            <input type="text" name="range" placeholder="Curto - Médio">
+                        </div>
+                    </div>
+                    <div class="dialog-row">
+                        <div class="dialog-wrapper">
+                            <label for="">Cargas</label>
+                            <input type="text" name="charge" placeholder="15">
+                        </div>
+                        <div class="dialog-wrapper">
+                            <label for="">Modo</label>
+                            <input type="text" name="mode" placeholder="Versátil">
+                        </div>
+                    </div>
+                    <div class="dialog-row">
+                        <div class="dialog-wrapper">
+                            <label for="">Rajada</label>
+                            <input type="text" name="burst" placeholder="1d4">
+                        </div>
+                        <div class="dialog-wrapper">
+                            <label for="">Empunhadura</label>
+                            <input type="text" name="grip" placeholder="Duas Mãos">
+                        </div>
+                    </div>
+                    <div class="dialog-wrapper">
+                        <label for="">Propriedade</label>
+                        <input type="text" name="prop" placeholder="Sem Propriedade">
+                    </div>
+                </div>
+                <menu>
+                    <li><button type="button" name="confirm">Confirmar</button></li>
+                    <li><button type="button" name="cancel">Cancelar</button></li>
+                </menu>
+                <button type="button" name="close" class="close">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </form>
+        </dialog>
+        <dialog class="dialog panel" data-pop="armors">
+            <form method="dialog">
+                <header>NOVO COLETE</header>
+                <div class="dialog-body">
+                    <div class="dialog-row">
+                        <div class="dialog-wrapper">
+                            <label for="">Nome</label>
+                            <input type="text" name="name" placeholder="Colete Escolar">
+                        </div>
+                        <div class="dialog-wrapper">
+                            <label for="">Categoria</label>
+                            <select name="cat">
+                                <option value="vest">Colete</option>
+                                <option value="shield">Escudo</option>
+                            </select>
+                        </div>
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="dialog-row">
+                        <div class="dialog-wrapper">
+                            <label for="">Bônus</label>
+                            <input type="text" name="defense" placeholder="1">
+                        </div>
+                        <div class="dialog-wrapper">
+                            <label for="">RD</label>
+                            <input type="text" name="rd" placeholder="0">
+                        </div>
+                    </div>
+                    <div class="dialog-row">
+                        <div class="dialog-wrapper">
+                            <label for="">Requisitos</label>
+                            <input type="text" name="req" placeholder="Sem Requisitos">
+                        </div>
+                        <div class="dialog-wrapper">
+                            <label for="">Penalidades</label>
+                            <input type="text" name="penalty" placeholder="Sem Penalidades">
+                        </div>
+                    </div>
+                    <div class="dialog-wrapper">
+                        <label for="">Propriedades</label>
+                        <input type="text" name="prop" placeholder="Propriedades">
+                    </div>
+                </div>
+                <menu>
+                    <li><button type="button" name="confirm">Confirmar</button></li>
+                    <li><button type="button" name="cancel">Cancelar</button></li>
+                </menu>
+                <button type="button" name="close" class="close">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </form>
+        </dialog>
+        <dialog class="dialog panel" data-pop="items">
+            <form method="dialog">
+                <header>NOVO ITEM</header>
+                <div class="dialog-body">
+                    <div class="dialog-row">
+                        <div class="dialog-wrapper">
+                            <label for="">Nome</label>
+                            <input type="text" name="name" placeholder="Morfina">
+                        </div>
+                        <div class="dialog-wrapper">
+                            <label for="">Quantidade</label>
+                            <input type="text" name="count" placeholder="1">
+                        </div>
+                        <div class="dialog-wrapper">
+                            <label for="">Categoria</label>
+                            <select name="cat">
+                                <option value="general">Item Geral</option>
+                                <option value="combat">Combate</option>
+                                <option value="tech">Tecnologia</option>
+                                <option value="heal">Cura</option>
+                                <option value="cloaths">Vestimenta</option>
+                            </select>
+                        </div>
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="dialog-wrapper">
+                        <label for="">Descrição</label>
+                        <textarea name="desc" placeholder="Consumindo uma Ação Padrão, o Aluno administra uma injeção supressora de dor que expurga imediatamente 1 Condição Negativa do alvo (Não Estabiliza)" autocomplete="off" spellcheck="false"></textarea>
+                    </div>
+                </div>
+                <menu>
+                    <li><button type="button" name="confirm">Confirmar</button></li>
+                    <li><button type="button" name="cancel">Cancelar</button></li>
+                </menu>
+                <button type="button" name="close" class="close">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </form>
+        </dialog>
+        <dialog class="dialog panel" data-pop="skills">
+            <form method="dialog">
+                <header>NOVA HABILIDADE</header>
+                <div class="dialog-body">
+                    <div class="dialog-row">
+                        <div class="dialog-wrapper">
+                            <label for="">Nome</label>
+                            <input type="text" name="name" placeholder="Gás Corrosivo">
+                        </div>
+                        <div class="dialog-wrapper">
+                            <label for="">Origem</label>
+                            <select name="cat">
+                                <option value="clase">Classe</option>
+                                <option value="school">Escola</option>
+                                <option value="lineage">Linhagem</option>
+                                <option value="club">Clube</option>
+                                <option value="train">Treinamento</option>
+                            </select>
+                        </div>
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="dialog-row">
+                         <div class="dialog-wrapper">
+                            <label for="">Ação</label>
+                            <input type="text" name="action" placeholder="Padrão">
+                        </div>
+                         <div class="dialog-wrapper">
+                            <label for="">Duração</label>
+                            <input type="text" name="duration" placeholder="1 Turno">
+                        </div>
+                    </div>
+                    <div class="dialog-row">
+                         <div class="dialog-wrapper">
+                            <label for="">Custo</label>
+                            <input type="text" name="cost" placeholder="3PH">
+                        </div>
+                         <div class="dialog-wrapper">
+                            <label for="">Limite</label>
+                            <input type="text" name="limit" placeholder="Sem Limite">
+                        </div>
+                    </div>
+                    <div class="dialog-row">
+                         <div class="dialog-wrapper">
+                            <label for="">Alcance</label>
+                            <input type="text" name="range" placeholder="9m">
+                        </div>
+                         <div class="dialog-wrapper">
+                            <label for="">Área / Alvo</label>
+                            <input type="text" name="area" placeholder="3m de raio">
+                        </div>
+                    </div>
+                    <div class="dialog-wrapper test">
+                        <label for="">Teste de resistência</label>
+                        <input type="text" name="test" placeholder="Fortitude evita condição, metade do dano">
+                    </div>
+                    <div class="dialog-wrapper">
+                        <label for="">Descrição</label>
+                        <textarea name="desc" placeholder="Com a sua Ação Padrão e 3 PH, arremessa uma granada química a até 9m. Causa 2d8 de Dano Tóxico. Criaturas num raio de 3m que falharem num Teste de Fortitude sofrem -1 na Defesa até o fim dos seus próximos turnos. (Evolui para 4d8 no Nível 15). Um sucesso evita a condição e mitiga o dano pela metade." autocomplete="off" spellcheck="false"></textarea>
+                    </div>
+                </div>
+                <menu>
+                    <li><button type="button" name="confirm">Confirmar</button></li>
+                    <li><button type="button" name="cancel">Cancelar</button></li>
+                </menu>
+                <button type="button" name="close" class="close">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </form>
+        </dialog>
+    </main>
+    
+    
+    <script type="module" src="script.js"></script>
+</body>
+</html>
+
+<!--
+<dialog class="dialog" data-pop="">
+    <form method="dialog"></form>
+    <div class="dialog-body">
+                    <div class="dialog-wrapper">
+                        <label for=""></label>
+                        <input>
+                    </div>
+                </div>
+</dialog>
+-->
